@@ -1,7 +1,7 @@
 [tools]
-uv = "0.13.9"
+uv = "0.13.10"
 just = "1.59.0"
-lefthook = "2.2.2"
+lefthook = "2.2.4"
 "github:crate-ci/typos" = "1.52.2"
 "cargo:committed" = "1.1.12"
 "cargo:taplo-cli" = "0.10.0"
